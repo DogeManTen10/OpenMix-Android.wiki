@@ -28,10 +28,11 @@ Target living-room screens using the existing Android codebase with updated navi
 ---
 
 ## Phase 3: VR App (Meta Quest 3 & PCVR)
-Build a dedicated 3D frontend in a VR engine (**Unity 6** or **Godot 4 with OpenXR**) that feels like a native VR game while reusing the C# `OpenMix.Core` logic.
+Build a dedicated 3D frontend in a VR engine (**Unity 6** with OpenXR**) that feels like a native VR game while reusing the C# `OpenMix.Core` logic.
 
 - [ ] **Engine setup:** Initialize a C#-friendly OpenXR project (Unity 6 + XR Interaction Toolkit / Meta XR SDK, or Godot 4 OpenXR).
 - [ ] **Tabletop 3D stage:** Build a 3D 5-slot mixing board on a virtual DJ booth or desk, plus a **Passthrough / Mixed Reality toggle** on Quest 3 to overlay the board in a real room.
+- [ ] **SteamVR Bindings:** Make sure different types of controllers work
 - [ ] **6DoF & Hand Tracking interactions:**
   - Grabbable physical cards with controller and hand-tracking support
   - Magnetic slot snap-zones with haptics and drop animations
@@ -40,7 +41,7 @@ Build a dedicated 3D frontend in a VR engine (**Unity 6** or **Godot 4 with Open
 - [ ] **Optional physical board bridge:**
   - *Quest Standalone:* Direct BLE connection to the board, or local Wi-Fi state sync from a phone running OpenMix-Android.
   - *PCVR:* Lightweight Windows C# companion bridge streaming board events over OSC, WebSockets, or UDP.
-- [ ] **Performance optimization:** Target a steady 90 fps on Quest 3 (72 fps fallback on older headsets) and keep real-time audio processing/time-stretching off the main render thread.
+- [ ] **Performance optimization:** Target a steady 90 fps on Quest 3 (72 fps fallback on older headsets) and keep real-time audio processing/time-stretching off the main render thread. 
 
 ---
 
